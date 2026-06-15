@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Florence Doré — Espace interne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- LOGIN -->
+  <section id="login" class="login">
+    <div class="login__inner">
+      <p class="eyebrow" data-i18n="brandLine">Florence Doré · depuis 1966</p>
+      <h1 class="login__word">Florence<br><em>Doré</em></h1>
+      <p class="login__sub" data-i18n="loginSub">Plateforme interne pour les équipes événementielles. Accès uniquement par code.</p>
+      <form id="login-form" class="login__form" autocomplete="off">
+        <label class="field">
+          <span data-i18n="accessCode">Code d'accès</span>
+          <input id="code" type="text" placeholder="ex. FD-2026" value="FD-2026" />
+        </label>
+        <button class="btn btn--accent" type="submit"><span data-i18n="enter">Entrer</span> <span class="arrow">→</span></button>
+      </form>
+      <p class="login__hint" data-i18n="loginHint">Code de démo déjà saisi — cliquez simplement sur « Entrer ».</p>
+    </div>
+    <div class="login__aside" aria-hidden="true">
+      <div class="login__aside-tag">Hospitality · Style · Expertise</div>
+    </div>
+  </section>
+
+  <!-- APP -->
+  <div id="app" class="app" hidden>
+    <header class="topbar">
+      <div class="topbar__brand">
+        <span class="brand-mark">Florence Doré</span>
+        <span class="brand-sub" data-i18n="intern">Interne</span>
+        <span class="demo-badge">Démo</span>
+      </div>
+      <div class="topbar__right">
+        <div class="langswitch" id="langswitch" aria-label="Langue">
+          <button class="langswitch__btn is-active" data-lang="fr">FR</button>
+          <button class="langswitch__btn" data-lang="en">EN</button>
+          <button class="langswitch__btn" data-lang="de">DE</button>
+        </div>
+        <div class="roleswitch" role="tablist" aria-label="Rôle">
+          <button class="roleswitch__btn is-active" data-role="agency" data-i18n="roleAgency">Agence</button>
+          <button class="roleswitch__btn" data-role="steward" data-i18n="roleSteward">Steward</button>
+        </div>
+        <button id="logout" class="btn btn--ghost" data-i18n="logout">Déconnexion</button>
+      </div>
+    </header>
+
+    <div class="shell">
+      <nav id="nav" class="sidenav" aria-label="Navigation"></nav>
+      <main id="view" class="view"></main>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
