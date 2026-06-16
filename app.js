@@ -33,7 +33,7 @@
       fbAbout: "Sur toi", fbFrom: "De toi", fbGive: "＋ Évaluer un événement", fbAgencyTitle: "Évaluer un steward", fbChoose: "Choisir un steward", fbComment: "Commentaire…", fbSubmit: "Envoyer l'évaluation",
       histEye: "Historique", histTitle: "Historique des missions", histSub: "Toutes les missions passées — lieu, cachet et évaluation. Tout est conservé.",
       thEvent: "Événement", thDate: "Date", thWageH: "Cachet", thRatingH: "Note",
-      tNew: "Nouvelle offre — le formulaire s'ouvrirait ici.", tUp: "Téléversement (simulé dans le prototype).", tInv: "Invitation envoyée (démo).", tApp: "Demande envoyée (démo).", tFb: "Évaluation envoyée (démo).", tPhoto: "Téléversement de photos (simulé).", searchPh: "Rechercher un steward…", backCrew: "← Équipe", sdRating: "Note moyenne", sdJobs: "Missions", sdCity: "Ville", sdHistory: "Historique des missions", sdReceived: "Évaluations reçues", noResult: "Aucun steward trouvé.", njEye: "Agence · Nouvelle offre", njTitle: "Créer une offre", njName: "Nom de l'événement", njClient: "Client", njDate: "Date", njLoc: "Lieu", njDress: "Dress code", njCrew: "Personnes requises", njWage: "Cachet", njInvite: "Inviter des stewards", njCancel: "Annuler", njCreate: "Créer l'offre", njCreated: "Offre créée — visible dans la vue d'ensemble.",
+      tNew: "Nouvelle offre — le formulaire s'ouvrirait ici.", tUp: "Téléversement (simulé dans le prototype).", tInv: "Invitation envoyée (démo).", tApp: "Demande envoyée (démo).", tFb: "Évaluation envoyée (démo).", tPhoto: "Téléversement de photos (simulé).", searchPh: "Rechercher un steward…", backCrew: "← Équipe", sdRating: "Note moyenne", sdJobs: "Missions", sdCity: "Ville", sdHistory: "Historique des missions", sdReceived: "Évaluations reçues", noResult: "Aucun steward trouvé.", njEye: "Agence · Nouvelle offre", njTitle: "Créer une offre", njName: "Nom de l'événement", njClient: "Client", njDate: "Date", njLoc: "Lieu", njDress: "Dress code", njCrew: "Personnes requises", njWage: "Cachet", njInvite: "Inviter des stewards", njCancel: "Annuler", njCreate: "Créer l'offre", njCreated: "Offre créée — visible dans la vue d'ensemble.", decline: "Refuser", tConfirmed: "Mission confirmée ✓", tDeclined: "Mission refusée.",
     },
     en: {
       brandLine: "Florence Doré · since 1966", loginSub: "Internal platform for event crews. Access by code only.",
@@ -59,7 +59,7 @@
       fbAbout: "About you", fbFrom: "From you", fbGive: "＋ Rate an event", fbAgencyTitle: "Rate a steward", fbChoose: "Choose a steward", fbComment: "Comment…", fbSubmit: "Send rating",
       histEye: "History", histTitle: "Mission history", histSub: "Every past mission — station, pay and rating. Everything is kept.",
       thEvent: "Event", thDate: "Date", thWageH: "Pay", thRatingH: "Rating",
-      tNew: "New job offer — the form would open here.", tUp: "Upload (simulated in prototype).", tInv: "Invitation sent (demo).", tApp: "Request sent (demo).", tFb: "Rating sent (demo).", tPhoto: "Photo upload (simulated).", searchPh: "Search a steward…", backCrew: "← Crew", sdRating: "Avg. rating", sdJobs: "Jobs", sdCity: "City", sdHistory: "Mission history", sdReceived: "Ratings received", noResult: "No steward found.", njEye: "Agency · New offer", njTitle: "Create an offer", njName: "Event name", njClient: "Client", njDate: "Date", njLoc: "Location", njDress: "Dress code", njCrew: "Crew needed", njWage: "Pay", njInvite: "Invite stewards", njCancel: "Cancel", njCreate: "Create offer", njCreated: "Offer created — visible on the overview.",
+      tNew: "New job offer — the form would open here.", tUp: "Upload (simulated in prototype).", tInv: "Invitation sent (demo).", tApp: "Request sent (demo).", tFb: "Rating sent (demo).", tPhoto: "Photo upload (simulated).", searchPh: "Search a steward…", backCrew: "← Crew", sdRating: "Avg. rating", sdJobs: "Jobs", sdCity: "City", sdHistory: "Mission history", sdReceived: "Ratings received", noResult: "No steward found.", njEye: "Agency · New offer", njTitle: "Create an offer", njName: "Event name", njClient: "Client", njDate: "Date", njLoc: "Location", njDress: "Dress code", njCrew: "Crew needed", njWage: "Pay", njInvite: "Invite stewards", njCancel: "Cancel", njCreate: "Create offer", njCreated: "Offer created — visible on the overview.", decline: "Decline", tConfirmed: "Job confirmed ✓", tDeclined: "Job declined.",
     },
     de: {
       brandLine: "Florence Doré · seit 1966", loginSub: "Interne Plattform für Event-Crews. Zutritt nur mit Zugangscode.",
@@ -85,14 +85,14 @@
       fbAbout: "Über dich", fbFrom: "Von dir", fbGive: "＋ Event bewerten", fbAgencyTitle: "Steward bewerten", fbChoose: "Steward wählen", fbComment: "Kommentar…", fbSubmit: "Bewertung senden",
       histEye: "Historie", histTitle: "Einsatz-Historie", histSub: "Alle vergangenen Einsätze — Ort, Lohn und Bewertung. Alles bleibt erhalten.",
       thEvent: "Event", thDate: "Datum", thWageH: "Lohn", thRatingH: "Bewertung",
-      tNew: "Neues Jobangebot — hier würde sich das Formular öffnen.", tUp: "Upload (im Prototyp simuliert).", tInv: "Einladung verschickt (Demo).", tApp: "Anfrage gesendet (Demo).", tFb: "Bewertung gesendet (Demo).", tPhoto: "Foto-Upload (simuliert).", searchPh: "Steward suchen…", backCrew: "← Crew", sdRating: "Ø Bewertung", sdJobs: "Einsätze", sdCity: "Stadt", sdHistory: "Einsatz-Historie", sdReceived: "Erhaltene Bewertungen", noResult: "Kein Steward gefunden.", njEye: "Agentur · Neues Angebot", njTitle: "Angebot erstellen", njName: "Event-Name", njClient: "Kunde", njDate: "Datum", njLoc: "Ort", njDress: "Dresscode", njCrew: "Benötigte Crew", njWage: "Lohn", njInvite: "Stewards einladen", njCancel: "Abbrechen", njCreate: "Angebot erstellen", njCreated: "Angebot erstellt — in der Übersicht sichtbar.",
+      tNew: "Neues Jobangebot — hier würde sich das Formular öffnen.", tUp: "Upload (im Prototyp simuliert).", tInv: "Einladung verschickt (Demo).", tApp: "Anfrage gesendet (Demo).", tFb: "Bewertung gesendet (Demo).", tPhoto: "Foto-Upload (simuliert).", searchPh: "Steward suchen…", backCrew: "← Crew", sdRating: "Ø Bewertung", sdJobs: "Einsätze", sdCity: "Stadt", sdHistory: "Einsatz-Historie", sdReceived: "Erhaltene Bewertungen", noResult: "Kein Steward gefunden.", njEye: "Agentur · Neues Angebot", njTitle: "Angebot erstellen", njName: "Event-Name", njClient: "Kunde", njDate: "Datum", njLoc: "Ort", njDress: "Dresscode", njCrew: "Benötigte Crew", njWage: "Lohn", njInvite: "Stewards einladen", njCancel: "Abbrechen", njCreate: "Angebot erstellen", njCreated: "Angebot erstellt — in der Übersicht sichtbar.", decline: "Absagen", tConfirmed: "Einsatz bestätigt ✓", tDeclined: "Einsatz abgesagt.",
     },
   };
   const t = (k) => (T[LANG] && T[LANG][k]) || T.fr[k] || k;
   const STATUS = {
-    fr: { confirmed: "Confirmé", planning: "En préparation", done: "Terminé", invited: "Invité" },
-    en: { confirmed: "Confirmed", planning: "Planning", done: "Done", invited: "Invited" },
-    de: { confirmed: "Bestätigt", planning: "In Planung", done: "Abgeschlossen", invited: "Eingeladen" },
+    fr: { confirmed: "Confirmé", planning: "En préparation", done: "Terminé", invited: "Invité", declined: "Refusé" },
+    en: { confirmed: "Confirmed", planning: "Planning", done: "Done", invited: "Invited", declined: "Declined" },
+    de: { confirmed: "Bestätigt", planning: "In Planung", done: "Abgeschlossen", invited: "Eingeladen", declined: "Abgesagt" },
   };
   const st = (s) => (STATUS[LANG] || STATUS.fr)[s] || s;
   const pillCls = (s) => s === "confirmed" ? "pill--ok" : s === "done" ? "pill--done" : "pill--warn";
@@ -135,7 +135,7 @@
   function renderNav() {
     nav.innerHTML = `<div class="nav-label">${t(state.role === "agency" ? "grp_agency" : "grp_steward")}</div>` +
       NAV[state.role].map(([id, k]) => `<button class="navitem ${state.view === id ? "is-active" : ""}" data-go="${id}"><span class="navitem__dot">◇</span>${t(k)}</button>`).join("");
-    nav.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { state.view = b.dataset.go; state.projectId = null; render(); }));
+    nav.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { state.view = b.dataset.go; state.projectId = null; closeNav(); render(); }));
   }
 
   /* ---------- VIEWS ---------- */
@@ -234,7 +234,10 @@
       const me = p.team.find((m) => m.id === "s1");
       return `<article class="card" data-project="${p.id}">${thumb(p)}<div class="card__client">${esc(p.client)}</div><h3>${esc(p.name)}</h3>
         <div class="card__meta"><span>${esc(p.date)}</span><span>${esc(p.location)}</span><span style="margin-top:.5em">${esc(me.shift)} · ${esc(me.place)} · <b>${esc(me.wage)}</b></span></div>
-        <div class="card__foot"><span class="pill ${pillCls(me.status)}">${st(me.status)}</span><span class="card__go">→</span></div></article>`;
+        <div class="card__foot"><span class="pill ${pillCls(me.status)}">${st(me.status)}</span>
+          ${me.status === "invited"
+            ? `<span class="row-actions"><button class="btn btn--ghost btn--sm" data-act="decline" data-pid="${p.id}">${t("decline")}</button><button class="btn btn--accent btn--sm" data-act="accept" data-pid="${p.id}">${t("confirm")} →</button></span>`
+            : `<span class="card__go">→</span>`}</div></article>`;
     }).join("");
     const inv = DB.jobBoard.filter((j) => j.invited).map(jobRow).join("") || `<p class="muted">${t("noInv")}</p>`;
     return `<div class="page-head"><p class="eyebrow">${t("meEye")} · ${esc(DB.stewards[0].name)}</p><h2>${t("meTitle")}</h2><p>${t("meSub")}</p></div>
@@ -243,8 +246,9 @@
   function vJobs() { return `<div class="page-head"><p class="eyebrow">${t("jobsEye")}</p><h2>${t("jobsTitle")}</h2><p>${t("jobsSub")}</p></div>${DB.jobBoard.map(jobRow).join("")}`; }
   function jobRow(j) {
     return `<div class="jobrow"><div><h4>${esc(j.name)}</h4><div class="jobrow__meta">${esc(j.date)} · ${esc(j.location)} · ${esc(j.role)} · <b>${esc(j.wage)}</b></div></div>
-      <span class="row-actions">${j.invited ? `<span class="pill pill--warn">${t("invited")}</span>` : ""}
-      <button class="btn btn--accent btn--sm" data-act="apply" data-n="${esc(j.name)}">${j.invited ? t("confirm") : t("apply")} →</button></span></div>`;
+      <span class="row-actions">${j.invited
+        ? `<button class="btn btn--ghost btn--sm" data-act="decline" data-pid="${j.id}">${t("decline")}</button><button class="btn btn--accent btn--sm" data-act="accept" data-pid="${j.id}">${t("confirm")} →</button>`
+        : `<button class="btn btn--accent btn--sm" data-act="apply" data-n="${esc(j.name)}">${t("apply")} →</button>`}</span></div>`;
   }
 
   function vHistory() {
@@ -296,7 +300,7 @@
   function bindView() {
     view.querySelectorAll("[data-project]").forEach((c) => c.addEventListener("click", () => { state.view = "cockpit"; state.projectId = c.dataset.project; render(); }));
     view.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { state.view = b.dataset.go; state.projectId = null; render(); }));
-    view.querySelectorAll("[data-act]").forEach((b) => b.addEventListener("click", () => handleAct(b.dataset.act, b.dataset.n)));
+    view.querySelectorAll("[data-act]").forEach((b) => b.addEventListener("click", () => handleAct(b.dataset.act, b.dataset.n, b.dataset.pid)));
     view.querySelectorAll("[data-chan]").forEach((b) => b.addEventListener("click", () => { state.chan = b.dataset.chan; render(); }));
     view.querySelectorAll("[data-steward]").forEach((r) => r.addEventListener("click", (e) => {
       if (e.target.closest("[data-act]")) return;
@@ -364,9 +368,29 @@
     });
   }
 
-  function handleAct(act, n) {
+  function confirmAssignment(pid, accept) {
+    const p = DB.projects.find((x) => x.id === pid);
+    if (p) {
+      let m = p.team.find((x) => x.id === "s1");
+      if (!m) { m = { id: "s1", name: DB.stewards[0].name, role: "Steward", place: "—", shift: "—", breakT: "—", wage: "—", status: "invited" }; p.team.push(m); }
+      if (accept && m.status !== "confirmed") { m.status = "confirmed"; p.crewConfirmed = Math.min(p.crewNeeded, p.crewConfirmed + 1); }
+      if (!accept) m.status = "declined";
+    }
+    const j = DB.jobBoard.find((x) => x.id === pid); if (j) j.invited = false;
+    render(); toast(accept ? t("tConfirmed") : t("tDeclined"));
+  }
+  function handleAct(act, n, pid) {
     if (act === "newjob") return openJobModal();
+    if (act === "accept") return confirmAssignment(pid, true);
+    if (act === "decline") return confirmAssignment(pid, false);
     const map = { uploadDoc: t("tUp"), uploadInfo: t("tUp"), photo: t("tPhoto"), invite: t("tInv") + (n ? " — " + n : ""), apply: t("tApp") + (n ? " — " + n : ""), rate: t("rate") + (n ? " — " + n : ""), givefb: t("fbGive"), fbsubmit: t("tFb") };
     toast(map[act] || "Demo");
   }
+
+  function closeNav() { nav.classList.remove("open"); const bd = document.getElementById("navBackdrop"); if (bd) bd.classList.remove("show"); }
+  (function () {
+    const mb = document.getElementById("menuBtn"), bd = document.getElementById("navBackdrop");
+    if (mb) mb.addEventListener("click", () => { const o = nav.classList.toggle("open"); if (bd) bd.classList.toggle("show", o); });
+    if (bd) bd.addEventListener("click", closeNav);
+  })();
 })();

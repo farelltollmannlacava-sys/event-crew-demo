@@ -58,6 +58,7 @@ const DB = {
         { id: "s4", name: "Aylin Demir", role: "Teamlead", place: "Coordination", shift: "14:00–01:00", breakT: "19:00 (45')", wage: "390 €", status: "confirmed" },
         { id: "s6", name: "Sofia Rossi", role: "Hostess", place: "Accueil VIP", shift: "16:00–00:00", breakT: "20:00 (30')", wage: "300 €", status: "confirmed" },
         { id: "s2", name: "Lena Hoffmann", role: "Hostess", place: "Accueil VIP", shift: "16:00–00:00", breakT: "20:00 (30')", wage: "300 €", status: "invited" },
+        { id: "s1", name: "Farell T. Lacava", role: "Steward", place: "Accueil VIP", shift: "16:00–00:00", breakT: "20:00 (30')", wage: "300 €", status: "invited" },
       ],
       info: ["Dress code strict : tout noir, chaussures fermées.", "Photos interdites en intérieur."],
     },
